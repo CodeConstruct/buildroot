@@ -1,0 +1,12 @@
+config BR2_PACKAGE_MCTP
+	bool "mctp"
+	help
+	  MCTP userspace tools
+
+if BR2_PACKAGE_MCTP
+config BR2_PACKAGE_MCTP_DEBUG_TOOLS
+	bool "Install mctp test/debug tools"
+	help
+	  Include protocol testing / debugging tools
+endif
+

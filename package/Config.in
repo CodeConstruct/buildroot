@@ -2565,6 +2565,7 @@ endif
 	source "package/lynx/Config.in"
 	source "package/macchanger/Config.in"
 	source "package/memcached/Config.in"
+	source "package/mctp/Config.in"
 	source "package/mii-diag/Config.in"
 	source "package/mini-snmpd/Config.in"
 	source "package/minidlna/Config.in"
