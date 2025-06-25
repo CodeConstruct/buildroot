@@ -1,5 +1,6 @@
 config BR2_PACKAGE_NVME
 	bool "nvme"
+	select BR2_PACKAGE_LIBNVME
 	help
 	  NVME utility, a utility for interacting with standard NVM
 	  Express (optimized PCI Express SSD interface) devices.
